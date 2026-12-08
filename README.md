@@ -13,7 +13,7 @@ By day I'm an AI engineer working on production agent systems. More at **[kushal
 ### I write about AI most weeks
 
 <!-- medium:start -->
-- [Always-On AI Agents Are Not Actually Always On](https://medium.com/@kushalbanda/always-on-ai-agents-are-not-actually-always-on-de577ca514ae)<br><sub>Medium · 7 Dec 2026</sub>
+- [Always-On AI Agents Are Not Actually Always On](https://medium.com/data-science-collective/always-on-ai-agents-are-not-actually-always-on-de577ca514ae)<br><sub>Medium · 7 Dec 2026</sub>
 - [Claude Duet Finishes the Jobs That End in a Test](https://pub.towardsai.net/claude-duet-finishes-the-jobs-that-end-in-a-test-ea8725434202)<br><sub>Towards AI · 29 Nov 2026</sub>
 - [Fold Your Subagents Into One Agent Loop](https://pub.towardsai.net/fold-your-subagents-into-one-agent-loop-02cb6ad421f4)<br><sub>Towards AI · 18 Nov 2026</sub>
 - [Don’t install 30 Claude Code plugins. Install these 6.](https://pub.towardsai.net/dont-install-30-claude-code-plugins-install-these-6-dcf74f8ecc26)<br><sub>Towards AI · 2 Nov 2026</sub>
